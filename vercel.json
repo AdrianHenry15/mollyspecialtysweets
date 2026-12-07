@@ -1,0 +1,7 @@
+{
+    "git": {
+        "deploymentEnabled": {
+            "fix/mss-001-storefront-verification": false
+        }
+    }
+}
