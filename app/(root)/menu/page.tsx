@@ -1,3 +1,4 @@
+import Merchandise from "@/components/merchandise";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -56,6 +57,8 @@ const menuSections: MenuSection[] = [
     },
 ];
 
+export const dynamic = "force-dynamic";
+
 export default function MenuPage() {
     return (
         <>
@@ -104,6 +107,8 @@ export default function MenuPage() {
                     <MenuSection key={section.id} section={section} />
                 ))}
             </div>
+
+            <Merchandise />
 
             <section className="bg-neutral-950">
                 <div className="mx-auto max-w-5xl px-5 py-20 text-center text-white sm:px-8">
