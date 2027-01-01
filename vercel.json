@@ -1,6 +1,7 @@
 {
     "git": {
         "deploymentEnabled": {
+            "release/coffee-release-003": false,
             "fix/mss-001-storefront-verification": false
         }
     }
